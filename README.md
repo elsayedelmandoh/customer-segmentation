@@ -37,6 +37,10 @@ Developed a K-means clustering model for customer segmentation and personalizati
   Python 3.x
   Jupyter Notebook
 
+## Kaggle Notebook
+
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/customer-segmentation-with-rfm-and-k-means - the same RFM feature engineering, PCA and K-Means segmentation, run end to end on Kaggle.
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
