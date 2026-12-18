@@ -33,6 +33,10 @@ Developed a K-means clustering model for customer segmentation and personalizati
 2. **Run the Jupyter Notebook:**
   Open and run the Jupyter Notebook customer_segmentation.ipynb to execute the entire analysis.
 
+## Kaggle Notebook
+
+Kaggle notebook: [Customer Segmentation with RFM and K-Means](https://www.kaggle.com/code/elsayedelmandoh/customer-segmentation-with-rfm-and-k-means) - the segmentation run end to end on Kaggle.
+
 ## Requirements
   Python 3.x
   Jupyter Notebook
